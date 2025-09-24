@@ -16,6 +16,12 @@ It’s built for DeFi airdrop farming and supports **multiple wallets**, **proxi
 
 ---
 
+### SUI Faucet
+
+https://faucet.sui.io/?network=testnet
+
+---
+
 ## 💻 Beginner Setup 
 
 ### ✅ Step 1: Install Node.js and Git
