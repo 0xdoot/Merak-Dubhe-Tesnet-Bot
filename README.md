@@ -100,7 +100,7 @@ git pull
 Run Script:
 
 ```bash
-node index.js
+node main.js
 ```
 
 The bot will:
