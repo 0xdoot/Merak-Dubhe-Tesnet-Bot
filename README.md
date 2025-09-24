@@ -24,7 +24,7 @@ https://faucet.sui.io/?network=testnet
 
 ## 💻 Beginner Setup 
 
-### ✅ Step 1: Install Node.js and Git
+### Step 1: Install Node.js and Git
 
 ```bash
 sudo apt update && sudo apt upgrade -y
@@ -32,7 +32,7 @@ sudo apt install nodejs npm git -y
 ````
 ---
 
-### ✅ Step 2: Clone the Bot Repository
+### Step 2: Clone the Bot Repository
 
 ```bash
 git clone https://github.com/0xdoot/Merak-Dubhe-Tesnet-Bot.git
@@ -41,7 +41,7 @@ cd Merak-Testnet-Bot
 
 ---
 
-### ✅ Step 3: Install Project Dependencies
+### Step 3: Install Project Dependencies
 
 ```bash
 npm install
@@ -56,7 +56,7 @@ This will install all required packages like:
 
 ## Configuration
 
-### ✅ Step 4: Create Your `.env` File
+### Step 4: Create Your `.env` File
 
 Inside `Merak-Testnet-Bot` folder, run:
 
@@ -77,7 +77,7 @@ PRIVATE_KEY_2=your_second_wallet
 
 ---
 
-### ✅ Step 5 (Optional): Add Proxies
+### Step 5 (Optional): Add Proxies
 
 Create a file named `proxies.txt` in the project folder:
 
@@ -124,7 +124,7 @@ MIT License – Feel free to fork & improve. Just give credit!
 
 ---
 
-## 📣 Credits
+## Credits
 
 Built by [[@doot](https://x.com/0x_rayne)] – touch on my X!
 
